@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5e9dd;
+            color: #4a3425;
+        }
+        h2, h3, th {
+            color: #5b3d27;
+        }
+        table {
+            background-color: #fff7ef;
+            border-radius: 10px;
+        }
+        img {
+            border-radius: 12px;
+            border: 3px solid #8b5e34;
+        }
+        a {
+            color: #8b5e34;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            color: #5b3d27;
+        }
+        input, textarea {
+            border: 2px solid #8b5e34;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        input[type="submit"] {
+            background-color: #8b5e34;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        input[type="submit"]:hover {
+            background-color: #5b3d27;
+        }
+        th, td {
+            border-color: #8b5e34;
+        }
+        /* Page Wrapper */
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        .header {
+            background-color: #8b5e34;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* Card-style Sections */
+        .card {
+            background-color: #fff7ef;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Left Profile Card */
+        .profile-card {
+            text-align: center;
+        }
+
+        /* Experience Table */
+        table.experience-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table.experience-table th, table.experience-table td {
+            padding: 10px;
+            border: 1px solid #8b5e34;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #8b5e34;
+            color: white;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Kurt Russelle Serraon</h1>
+        <p>Professional Profile Page</p>
+    </div>
+
+<!-- Simple Navigation -->
+<div>
+    <h2>
+        <a href="#home">Home</a> |
+        <a href="#about">About Me</a>
+    </h2>
+</div>
+
+<hr>
+
+<!-- 2-Column Layout -->
+<table width="100%" cellpadding="10" cellspacing="0" border="0">
+    <tr>
+
+        <!-- LEFT COLUMN -->
+        <td width="35%" valign="top">
+
+            <div id="home" align="center">
+                <!-- Added your actual picture URL -->
+                <img src="https://authapi.virtualstaff.ph/api/v1/file/download/667d0d41348ab4002bf543ba" alt="Kurt Serraon Picture" width="220"><br><br>
+
+                <h2><strong>KURT RUSSELLE SERRAON</strong></h2>
+                <span>Customer Service • Virtual Assistant • Social Media Manager</span>
+            </div>
+
+            <hr>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Phone: 09763427047</p>
+                <p>Email: kurt.kieh@gmail.com</p>
+                <p>Location: Quezon City, Philippines</p>
+            </div>
+
+            <hr>
+
+            <div>
+                <h3>Skills</h3>
+                <dl>
+                    <dt><strong>Professional Skills</strong></dt>
+                    <dd>Social Media Management</dd>
+                    <dd>Customer Service</dd>
+                    <dd>Administrative Assistance</dd>
+                    <dd>Programming</dd>
+
+                    <dt><strong>Additional Skills</strong></dt>
+                    <dd>Technical Support</dd>
+                    <dd>Graphic Design</dd>
+                    <dd>Content Creation</dd>
+                    <dd>Time Management</dd>
+                </dl>
+            </div>
+
+        </td>
+
+        <!-- RIGHT COLUMN -->
+        <td width="65%" valign="top">
+
+            <div id="about">
+                <h2>About Me</h2>
+                <p>
+                    Hi! I’m <strong>Kurt Russelle Serraon</strong>, an aspiring IT professional with strong experience in customer service,
+                    technical support, virtual assistance, and social media management. I excel in helping customers, creating content,
+                    organizing online operations, and supporting businesses through reliable remote work.
+                </p>
+                <p>
+                    I am passionate about learning, improving my skills, and using technology to deliver high-quality work. With a strong
+                    background in communication, multitasking, and digital operations, I aim to build a successful career that combines
+                    technology and service.
+                </p>
+            </div>
+
+            <hr>
+
+            <div>
+                <h2>Experience</h2>
+                <table border="1" cellpadding="8" width="100%">
+                    <tr>
+                        <th>Position</th>
+                        <th>Company</th>
+                        <th>Year</th>
+                    </tr>
+                    <tr>
+                        <td>Social Media Manager</td>
+                        <td>Human Growth Foundation</td>
+                        <td>2024–2025</td>
+                    </tr>
+                    <tr>
+                        <td>Customer Service Representative</td>
+                        <td>Everise</td>
+                        <td>2023–2024</td>
+                    </tr>
+                    <tr>
+                        <td>Virtual Assistant</td>
+                        <td>Goldensteer</td>
+                        <td>2022–2023</td>
+                    </tr>
+                    <tr>
+                        <td>Technical Support Representative</td>
+                        <td>Teleperformance</td>
+                        <td>2022</td>
+                    </tr>
+                    <tr>
+                        <td>Customer Service Representative</td>
+                        <td>Concentrix</td>
+                        <td>2020–2022</td>
+                    </tr>
+                </table>
+            </div>
+
+            <hr>
+
+            <div>
+                <h2>Message Me</h2>
+                <form action="submit" method="post">
+                    <p>Name:<br><input type="text" name="name"></p>
+                    <p>Email:<br><input type="email" name="email"></p>
+                    <p>Message:<br><textarea name="message" rows="4" cols="40"></textarea></p>
+                    <p><input type="submit" value="Send"></p>
+                </form>
+            </div>
+
+        </td>
+
+    </tr>
+</table>
+
+<hr>
+
+<!-- FOOTER -->
+<div class="footer">
+    <strong>WebProg - Web Programming 2025</strong>
+</div>
+</div>
+</body>
+</html>

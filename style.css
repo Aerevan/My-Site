@@ -1,0 +1,324 @@
+/* GENERAL */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5e9dd;
+    color: #4a3425;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #8b5e34;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffe5c2;
+}
+
+/* FLEXBOX LAYOUT */
+#main-content {
+    display: flex;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+.left-column {
+    flex: 1;
+    width: 50%;
+}
+
+.right-column {
+    flex: 2;
+    width: 50%;
+}
+
+/* PROFILE */
+.profile-card {
+    text-align: center;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid #8b5e34;
+    object-fit: cover;
+}
+
+.name {
+    color: #5b3d27;
+    margin-top: 10px;
+}
+
+.job-title {
+    font-style: italic;
+    color: #5b3d27;
+}
+
+/* CONTACT */
+.contact-section p,
+.contact-section a {
+    font-size: 15px;
+    color: #4a3425;
+}
+
+.contact-section a:hover {
+    color: #8b5e34;
+}
+
+/* SKILLS */
+.skills-section {
+    background-color: #fff7ef;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #8b5e34;
+}
+
+.skills-section dd {
+    margin-left: 20px;
+    padding: 3px 0;
+}
+
+/* ABOUT */
+.about-section p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* EXPERIENCE TABLE */
+.experience-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff7ef;
+}
+
+.experience-table th,
+.experience-table td {
+    border: 1px solid #8b5e34;
+    padding: 10px;
+}
+
+/* MESSAGE FORM */
+.message-form input,
+.message-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #8b5e34;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.message-form input[type="submit"] {
+    background-color: #8b5e34;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.message-form input[type="submit"]:hover {
+    background-color: #5b3d27;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #8b5e34;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* =========================
+   DARK MODE – CUSTOM COLORS
+   ========================= */
+
+.dark-mode {
+  background-color: #0a0703;
+  color: #f7f2ee;
+}
+
+/* Header / Navbar */
+.dark-mode .navbar {
+  background-color: #140d07;
+  color: #f7f2ee;
+}
+
+.dark-mode .navbar a {
+  color: #f7f2ee;
+}
+
+.dark-mode .navbar a:hover {
+  color: #f7f2ee;
+  opacity: 0.85;
+}
+
+/* All text elements */
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode p,
+.dark-mode span,
+.dark-mode li,
+.dark-mode dt,
+.dark-mode dd,
+.dark-mode th,
+.dark-mode td,
+.dark-mode label {
+  color: #f7f2ee;
+}
+
+/* Profile name & job title */
+.dark-mode .name,
+.dark-mode .job-title {
+  color: #f7f2ee;
+}
+
+/* Contact section */
+.dark-mode .contact-section p,
+.dark-mode .contact-section a {
+  color: #f7f2ee;
+}
+
+/* Skills & cards */
+.dark-mode .skills-section,
+.dark-mode .profile-card,
+.dark-mode .experience-table {
+  background-color: #140d07;
+  color: #f7f2ee;
+  border-color: #3a2a1e;
+}
+
+/* Experience table */
+.dark-mode .experience-table th,
+.dark-mode .experience-table td {
+  border-color: #3a2a1e;
+  color: #f7f2ee;
+}
+
+/* Message form */
+.dark-mode .message-form input,
+.dark-mode .message-form textarea {
+  background-color: #140d07;
+  color: #f7f2ee;
+  border-color: #3a2a1e;
+}
+
+.dark-mode .message-form input::placeholder,
+.dark-mode .message-form textarea::placeholder {
+  color: #cfc7c2;
+}
+
+/* Buttons */
+.dark-mode button,
+.dark-mode input[type="submit"] {
+  background-color: #3d2814;
+  color: #f7f2ee;
+  border: 2px solid #3a2a1e;
+}
+
+.dark-mode button:hover,
+.dark-mode input[type="submit"]:hover {
+  background-color: #3d2814;
+}
+
+/* Footer */
+.dark-mode .footer {
+  background-color: #140d07;
+  color: #f7f2ee;
+}
+
+
+/* =========================
+   DARK MODE – VISUAL POLISH
+   ========================= */
+
+/* Subtle card depth */
+.dark-mode .profile-card,
+.dark-mode .skills-section,
+.dark-mode .about-section,
+.dark-mode .message-form,
+.dark-mode .experience-section {
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+  border-radius: 14px;
+}
+
+/* Slightly softer borders everywhere */
+.dark-mode .skills-section,
+.dark-mode .profile-card,
+.dark-mode .experience-table,
+.dark-mode .message-form input,
+.dark-mode .message-form textarea,
+.dark-mode button,
+.dark-mode input[type="submit"] {
+  border-color: rgba(247, 242, 238, 0.25);
+}
+
+/* =========================
+   TABLE CONTRAST BOOST ONLY
+   ========================= */
+
+.dark-mode .experience-table {
+  background-color: #140d07;
+}
+
+/* Table header slightly darker for separation */
+.dark-mode .experience-table th {
+  background-color: #1c140d;
+  font-weight: bold;
+}
+
+/* Row contrast for readability */
+.dark-mode .experience-table tr:nth-child(even) {
+  background-color: #17100a;
+}
+
+.dark-mode .experience-table tr:nth-child(odd) {
+  background-color: #140d07;
+}
+
+/* Row hover effect (very subtle) */
+.dark-mode .experience-table tr:hover {
+  background-color: #22170f;
+}
+
+/* =========================
+   BUTTON & INPUT POLISH
+   ========================= */
+
+.dark-mode button,
+.dark-mode input[type="submit"] {
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dark-mode button:hover,
+.dark-mode input[type="submit"]:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Inputs focus glow (very subtle) */
+.dark-mode .message-form input:focus,
+.dark-mode .message-form textarea:focus {
+  box-shadow: 0 0 0 2px rgba(247, 242, 238, 0.25);
+}
+
+#greeting {
+  margin-top: 8px;
+  font-weight: bold;
+  font-style: italic;
+}
+
